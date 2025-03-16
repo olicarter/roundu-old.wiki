@@ -1,5 +1,3 @@
-## Project Creation, Bidding, and Voting
-
 ### Project Creation
 Roundu empowers individuals and communities to propose and fund local projects that improve their neighborhoods. The project creation process is designed to ensure feasibility, transparency, and community engagement. 
 
